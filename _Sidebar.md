@@ -1,4 +1,6 @@
-## Documents
+## Wiki
+
+## _Documents_
 
 ## _Sprints_
 ### **_Sprint 0_**
