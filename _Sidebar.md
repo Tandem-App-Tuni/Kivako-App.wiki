@@ -19,14 +19,14 @@
  * [Planejamento][Sprint Planning 3]
  * [Resultados][Sprint Results 3]
 
-[Sprint Planning 0]:
-[Sprint Results 0]:
+[Sprint Planning 0]:https://github.com/Tandem-App-Tuni/Kivako-App/wiki
+[Sprint Results 0]:https://github.com/Tandem-App-Tuni/Kivako-App/wiki
 
-[Sprint Planning 1]:
-[Sprint Results 1]:
+[Sprint Planning 1]:https://github.com/Tandem-App-Tuni/Kivako-App/wiki
+[Sprint Results 1]:https://github.com/Tandem-App-Tuni/Kivako-App/wiki
 
-[Sprint Planning 2]:
-[Sprint Results 2]:
+[Sprint Planning 2]:https://github.com/Tandem-App-Tuni/Kivako-App/wiki
+[Sprint Results 2]:https://github.com/Tandem-App-Tuni/Kivako-App/wiki
 
-[Sprint Planning 3]:
-[Sprint Results 3]:
+[Sprint Planning 3]:https://github.com/Tandem-App-Tuni/Kivako-App/wiki
+[Sprint Results 3]:https://github.com/Tandem-App-Tuni/Kivako-App/wiki
